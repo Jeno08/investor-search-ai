@@ -1,11 +1,11 @@
 # Investor Search AI
 
-[![Netlify](https://img.shields.io/badge/Live_Demo-Netlify-brightgreen)](https://your-netlify-url.netlify.app)
+[![Netlify](https://img.shields.io/badge/Live_Demo-Netlify-brightgreen)](https://effortless-pastelito-db9379.netlify.app/)
 [![Glassmorphism](https://img.shields.io/badge/Design-Glassmorphism-blueviolet)](https://css.glass)
 [![AI_Ready](https://img.shields.io/badge/AI-OpenAI%20Ready-green)](https://platform.openai.com)
 
 ## Live Demo
-**[https://your-netlify-url.netlify.app](https://your-netlify-url.netlify.app)**
+**[https://effortless-pastelito-db9379.netlify.app/](https://effortless-pastelito-db9379.netlify.app/)**
 
 **Test it now:** FinTech + India → Sequoia, Accel, Tiger Global
 
